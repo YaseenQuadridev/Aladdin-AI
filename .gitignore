@@ -1,0 +1,77 @@
+# ============================================
+# Aladdin AI — Python Project .gitignore
+# ============================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Virtual Environments ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Pytest / Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# --- IDEs / Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS-generated files ---
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# --- Environment / Secrets ---
+# Ignore actual env files, but keep .env.example as a template
+.env
+.env.local
+.env.*
+!.env.example
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Aladdin-specific: local data & runtime files ---
+# The user's local Aladdin data directory (contains SQLite DB, KB files, etc.)
+# This should NOT be versioned — it is personal user data.
+.aladdin/
+*.sqlite3
+*.db
+
+# --- Temporary files ---
+tmp/
+temp/
+*.tmp
